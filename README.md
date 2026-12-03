@@ -1,7 +1,7 @@
 # Agent Sandbox Eval
 
 Agent Sandbox Eval is a local-first framework for evaluating tool-using AI agents in reproducible Docker sandboxes.
-When the task setup or the grading changes between runs, you cannot tell whether a score moved because of the agent, so this framework keeps both in task manifests you rerun unchanged.
+When the task setup or the success criteria change between runs, you cannot tell whether a score moved because of the agent, so this framework keeps both in task manifests you rerun unchanged.
 
 - Task manifests that set up each task in its own Docker sandbox.
 - JSONL trajectories of each run's tool calls, tool results, and grade.
